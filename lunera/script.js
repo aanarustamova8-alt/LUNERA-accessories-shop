@@ -154,10 +154,14 @@ orderForm.addEventListener("submit", function(event) {
         return;
     }
 
-    message.textContent = "Заказыңыз ийгиликтүү кабыл алынды! 💗";
+    message.textContent = "Заказыңыз ийгиликтүү кабыл алынды 💗";
     message.style.color = "green";
 
-    orderForm.reset();
+   cart = [];
+   localStorage.setItem("luneraCart", JSON.stringify(cart));
+   displayCart();
+
+orderForm.reset();
 
     setTimeout(function() {
         message.textContent = "";
