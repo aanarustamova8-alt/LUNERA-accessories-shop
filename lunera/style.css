@@ -626,4 +626,11 @@ header {
 
 }
 
+#order-form input:focus,
+#order-form textarea:focus {
+    border-color: #C96B4B;
+    box-shadow: 0 0 0 0.2rem rgba(201, 107, 75, 0.15);
+    outline: none;
+}
+
 
